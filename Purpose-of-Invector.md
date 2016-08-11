@@ -1,0 +1,1 @@
+This package exists to help deal with strings in R, especially when matching up sample labels for biological annotation purposes. The function provides a soft match, finding whether the elements in one vector are contained in another vector.
